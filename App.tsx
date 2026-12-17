@@ -62,7 +62,7 @@ export default function App() {
   };
 
   const openExternal = async (pkg: string) => {
-    const target = `intent://${url.replace(/^https?:\\/\\//, '')}#Intent;scheme=https;package=${pkg};end`;
+    const target = `intent://${url.replace(/^https?:\/\//, '')}#Intent;scheme=https;package=${pkg};end`;
     try { await Linking.openURL(target); }
     catch { Alert.alert('التطبيق غير متاح', 'ثبّت المتصفح المطلوب أولاً، ثم حاول مرة أخرى.'); }
   };
