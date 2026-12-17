@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "Stealth Browser",
@@ -11,9 +12,6 @@
       "permissions": [
         "INTERNET"
       ]
-    },
-    "plugins": [
-      "react-native-webview"
-    ]
+    }
   }
 }
