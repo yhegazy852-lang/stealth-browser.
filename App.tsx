@@ -53,7 +53,7 @@ export default function App() {
   const navigate = (raw: string) => {
     const value = raw.trim();
     if (!value) return;
-    const target = /^https?:\\/\\//i.test(value)
+    const target = /^https?:\/\//i.test(value)
       ? value
       : (value.includes('.') && !value.includes(' ') ? 'https://' + value : 'https://www.startpage.com/do/dsearch?query=' + encodeURIComponent(value));
     setUrl(target);
