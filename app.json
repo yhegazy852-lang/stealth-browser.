@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Stealth Browser",
+    "slug": "stealth-browser",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.stealth.browser",
+      "versionCode": 1,
+      "permissions": [
+        "INTERNET"
+      ]
+    },
+    "plugins": [
+      "react-native-webview"
+    ]
+  }
+}
